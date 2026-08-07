@@ -1,0 +1,8 @@
+scikit-learn>=1.4
+xgboost>=2.0
+imbalanced-learn>=0.12
+shap>=0.44
+tensorflow>=2.15
+pandas
+numpy
+pyarrow

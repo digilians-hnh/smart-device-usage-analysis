@@ -1,0 +1,23 @@
+# ============================================================================
+# ActiPulse — Streamlit app dependencies
+# Install with: pip install -r requirements.txt
+# This file covers app/, scripts/, and tests/ only. Model TRAINING
+# dependencies (xgboost, imbalanced-learn, shap, tensorflow, ...) live in
+# notebooks/03_ML_Phase/requirements_ml_pipeline.txt and are intentionally
+# NOT installed here -- Streamlit Community Cloud only needs to run the
+# already-trained models, not retrain them.
+# ============================================================================
+
+streamlit>=1.30
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.4
+joblib>=1.3
+
+# ---- Smart Watch Sync ----
+# Optional: enables the 30-second auto-refresh in Smart Watch Sync mode.
+# The app runs fine without it (falls back to a manual "Refresh Now" button).
+streamlit-autorefresh>=1.0
+
+# ---- Testing (tests/test_models.py) ----
+pytest>=7.4

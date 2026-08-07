@@ -1,0 +1,13 @@
+{
+  "macro_f1": {
+    "RandomForest": {
+      "macro_f1": 0.635273145973954
+    },
+    "XGBoost": {
+      "macro_f1": 0.6145614415446131
+    },
+    "LSTM": {
+      "macro_f1": 0.5303
+    }
+  }
+}
