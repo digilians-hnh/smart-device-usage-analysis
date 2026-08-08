@@ -249,6 +249,18 @@ prediction pipeline runs end to end. Tests for the (currently absent)
 
 ## Contributors
 
-- Project author / maintainer — see `docs/DOCUMENTATION.md` for full
-  methodology credit and dataset attribution (FitBit Fitness Tracker Data,
-  Kaggle — Mobius; reference notebook by Jose Santibanez).
+| Team Member | Contributions |
+|-------------|---------------|
+| **Hayam Wahdan** | Exploratory Data Analysis (EDA) & Data Preprocessing, Smart Watch Sync Pipeline Design & Implementation, Synthetic Smartwatch Data Generation, Streamlit Application Development & Deployment, Repository Refactoring & Project Integration |
+| **Hoda Elhamahmy** | Machine Learning Model Development & Training |
+| **Nada Fahmy** | Model Evaluation, Performance Analysis & Documentation |
+
+## Acknowledgments
+
+This project was developed as part of the **AI Tools & Technologies Graduation Project**.
+
+Dataset:
+- **FitBit Fitness Tracker Data (Kaggle – Mobius)**
+
+Reference Materials:
+- Course materials and project requirements provided by the AI Tools & Technologies Program.
