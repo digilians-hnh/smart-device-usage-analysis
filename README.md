@@ -196,15 +196,6 @@ against XGBoost and an LSTM baseline; Random Forest came out ahead on both
 tasks. See [`notebooks/03_ML_Phase/RESULTS.md`](notebooks/03_ML_Phase/RESULTS.md)
 for the full comparison table and per-class breakdown.
 
-## Screenshots
-
-_Add screenshots to `assets/screenshots/` and reference them here, e.g.:_
-
-```markdown
-![Manual Entry mode](assets/screenshots/manual_entry.png)
-![Smart Watch Sync mode](assets/screenshots/smart_watch_sync.png)
-```
-
 ## Project Architecture
 
 **Manual Entry mode:**
