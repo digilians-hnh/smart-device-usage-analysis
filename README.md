@@ -17,7 +17,6 @@ two input modes — manual entry and a simulated **Smart Watch Sync**.
 - [Running the Streamlit App](#running-the-streamlit-app)
 - [Dataset](#dataset)
 - [Models](#models)
-- [Screenshots](#screenshots)
 - [Project Architecture](#project-architecture)
 - [Testing](#testing)
 - [Future Improvements](#future-improvements)
